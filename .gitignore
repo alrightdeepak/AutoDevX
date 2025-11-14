@@ -1,0 +1,5 @@
+.env
+workdir/
+agents/__pycache__/
+config/__pycache__/
+team/__pycache__/
